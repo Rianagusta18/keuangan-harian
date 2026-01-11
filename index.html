@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aplikasi Keuangan Harian</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- PWA -->
+    <link rel="manifest" href="manifest.json" />
+    <link rel="icon" href="assets/icons/icon-192.png" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <h1>Keuangan Harian</h1>
+      <p>Catat pemasukan & pengeluaran</p>
+    </header>
+
+    <!-- SALDO -->
+    <section class="saldo">
+      <h2>Total Saldo</h2>
+      <h3 id="totalSaldo">Rp 0</h3>
+    </section>
+
+    <!-- FORM INPUT -->
+    <section class="form-section">
+      <h2>Tambah Transaksi</h2>
+
+      <form id="formTransaksi">
+        <input type="number" id="jumlah" placeholder="Jumlah (Rp)" required />
+
+        <select id="jenis" required>
+          <option value="">Pilih Jenis</option>
+          <option value="masuk">Pemasukan</option>
+          <option value="keluar">Pengeluaran</option>
+        </select>
+
+        <select id="kategori" required>
+          <option value="">Pilih Kategori</option>
+          <option value="Makan">Makan</option>
+          <option value="Transport">Transport</option>
+          <option value="Belanja">Belanja</option>
+          <option value="Lainnya">Lainnya</option>
+        </select>
+
+        <button type="submit">Simpan</button>
+      </form>
+    </section>
+
+    <!-- DAFTAR TRANSAKSI -->
+    <section class="list-section">
+      <h2>Riwayat Transaksi</h2>
+
+      <ul id="daftarTransaksi">
+        <!-- Data transaksi muncul di sini -->
+      </ul>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>UAS - Aplikasi Web Mobile</p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+    <!-- SERVICE WORKER -->
+    <script>
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.register("service-worker.js");
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,176 @@
+  /* ================================
+    RESET & DASAR
+  ================================ */
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+  }
+
+  body {
+      background-color: #f4f6f8;
+      color: #333;
+      padding-bottom: 80px;
+  }
+
+  /* ================================
+    HEADER
+  ================================ */
+  .header {
+      background-color: #2c7be5;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+  }
+
+  .header h1 {
+      font-size: 22px;
+  }
+
+  .header p {
+      font-size: 14px;
+      margin-top: 5px;
+  }
+
+  /* ================================
+    SALDO
+  ================================ */
+  .saldo {
+      background-color: #ffffff;
+      margin: 15px;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  }
+
+  .saldo h2 {
+      font-size: 16px;
+      color: #666;
+  }
+
+  .saldo h3 {
+      font-size: 26px;
+      margin-top: 10px;
+      color: #2c7be5;
+  }
+
+  /* ================================
+    FORM INPUT
+  ================================ */
+  .form-section {
+      background-color: #ffffff;
+      margin: 15px;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  }
+
+  .form-section h2 {
+      font-size: 16px;
+      margin-bottom: 15px;
+  }
+
+  #formTransaksi input,
+  #formTransaksi select {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+  }
+
+  #formTransaksi button {
+      width: 100%;
+      padding: 12px;
+      background-color: #2c7be5;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+  }
+
+  #formTransaksi button:hover {
+      background-color: #1a68d1;
+  }
+
+  /* ================================
+    DAFTAR TRANSAKSI
+  ================================ */
+  .list-section {
+      margin: 15px;
+  }
+
+  .list-section h2 {
+      font-size: 16px;
+      margin-bottom: 10px;
+  }
+
+  #daftarTransaksi {
+      list-style: none;
+  }
+
+  #daftarTransaksi li {
+      background-color: #ffffff;
+      padding: 15px;
+      margin-bottom: 10px;
+      border-radius: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  }
+
+  /* Warna pemasukan & pengeluaran */
+  #daftarTransaksi li.masuk {
+      border-left: 5px solid #28a745;
+  }
+
+  #daftarTransaksi li.keluar {
+      border-left: 5px solid #dc3545;
+  }
+
+  #daftarTransaksi li span {
+      font-size: 14px;
+  }
+
+  #daftarTransaksi button {
+      background-color: #dc3545;
+      border: none;
+      color: #fff;
+      padding: 6px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 12px;
+  }
+
+  #daftarTransaksi button:hover {
+      background-color: #b52a37;
+  }
+
+  /* ================================
+    FOOTER
+  ================================ */
+  .footer {
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+      background-color: #ffffff;
+      text-align: center;
+      padding: 10px;
+      font-size: 12px;
+      border-top: 1px solid #ddd;
+  }
+
+  /* ================================
+    RESPONSIVE (OPSIONAL)
+  ================================ */
+  @media (min-width: 600px) {
+      body {
+          max-width: 480px;
+          margin: auto;
+      }
+  }
